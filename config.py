@@ -1,0 +1,3 @@
+# config.py
+BOT_TOKEN = "9082099668:AAE3rCOUPk2AHz-qMZXWM7HBL-I0Gy8aJ_8"
+ADMIN_IDS = [8782113948]  # Telegram user IDs админов
